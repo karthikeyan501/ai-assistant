@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI LifeOS — Intelligent Personal Operating System</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="landing-shell">
+    <header class="landing-nav">
+      <div class="brand-mark">
+        <span class="brand-icon">OS</span>
+        <span>AI LifeOS</span>
+      </div>
+      <div style="display:flex; gap:10px; align-items:center;">
+        <button id="themeToggleBtn" class="btn btn-ghost btn-sm" type="button">Theme</button>
+        <a href="/login.html" class="btn btn-secondary btn-sm">Sign In</a>
+        <a href="/register.html" class="btn btn-primary btn-sm">Get Started</a>
+      </div>
+    </header>
+
+    <main class="landing-hero">
+      <span class="landing-badge">Powered by Google Gemini Tool Calling &amp; RAG</span>
+      <h1>Your All-in-One Intelligent<br />Personal Operating System</h1>
+      <p>
+        Manage tasks, calendar events, notes, documents, long-term AI memory, smart reminders, and productivity analytics—all orchestrated seamlessly by one central AI assistant.
+      </p>
+      <div style="display:flex; gap:12px; justify-content:center; flex-wrap:wrap;">
+        <a href="/register.html" class="btn btn-primary">Create Free Workspace</a>
+        <a href="/login.html" class="btn btn-secondary">Sign In to Dashboard</a>
+      </div>
+    </main>
+
+    <section class="feature-grid">
+      <div class="card">
+        <h3 class="card-title">Central AI Orchestrator</h3>
+        <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:0;">
+          Natural-language control over every module with validated tool calling and confirmation gates for destructive actions.
+        </p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">Document RAG Intelligence</h3>
+        <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:0;">
+          Upload PDF and TXT files, embed chunks into ChromaDB, and ask grounded questions with exact page and chunk citations.
+        </p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">Tasks, Calendar &amp; Reminders</h3>
+        <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:0;">
+          Priority tracking, conflict-aware FullCalendar scheduling, and persistent APScheduler background reminders.
+        </p>
+      </div>
+      <div class="card">
+        <h3 class="card-title">Controlled AI Memory &amp; Analytics</h3>
+        <p style="color:var(--text-secondary); font-size:0.9rem; margin-bottom:0;">
+          Inspectable user-approved memory store plus Chart.js productivity trends and weekly insights.
+        </p>
+      </div>
+    </section>
+  </div>
+
+  <script src="/js/ui.js"></script>
+  <script>
+    if (localStorage.getItem("lifeos_token")) {
+      window.location.href = "/dashboard.html";
+    }
+    document.getElementById("themeToggleBtn").addEventListener("click", () => UI.toggleTheme());
+  </script>
+</body>
+</html>
